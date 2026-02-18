@@ -1,0 +1,362 @@
+[
+  {
+    "title": "Ancillary support package to include LEDs and consumables",
+    "category": "lighting",
+    "additional_info": "Ancillary cargo hold support package to include LEDs and consumables. LED upgrades onboard ship result in considerable long term savings while satisfying green initiatives. LEDs have also proven to offer a safer working environment onboard ship, resulting in increased morale and an environment of overall confidence for the mission.",
+    "tags": ["LED", "shipboard", "lighting"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "LED Conversion Suite",
+    "category": "lighting",
+    "additional_info": "Ancillary cargo hold support package to include LEDs of various sizes. LED upgrades onboard ship result in considerable long term savings while satisfying green initiatives. LEDs have also proven to offer a safer working environment onboard ship, resulting in increased morale and an environment of overall confidence for the mission.",
+    "tags": ["LED", "lighting", "shipboard"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "Ancillary lighting installation package to include installation of LED and consumables onboard west coast MSC ship (TBD)",
+    "category": "installation",
+    "additional_info": "Installation of support package to include lights and consumables for LED upgrade onboard west coast MSC ship (TBD).",
+    "tags": ["LED", "installation", "MSC"],
+    "tier": 2,
+    "risk_notes": "Installation language; ensure installation is a separate line item/SOW per FY26 guidance and avoid embedding install scope inside equipment description."
+  },
+  {
+    "title": "Ancillary lighting installation package to include installation of LED and consumables onboard USNS William R. Button T-AK-3012",
+    "category": "installation",
+    "additional_info": "Installation of support package to include lights and consumables for LED upgrade onboard USNS Button.",
+    "tags": ["LED", "installation", "USNS"],
+    "tier": 2,
+    "risk_notes": "Installation language; ensure installation is a separate line item/SOW and not bundled into equipment description."
+  },
+  {
+    "title": "Ancillary lighting installation package to include installation of LED and consumables onboard ESB-7",
+    "category": "installation",
+    "additional_info": "Installation of support package to include lights and consumables for LED upgrade onboard ESB-7.",
+    "tags": ["LED", "installation", "ESB"],
+    "tier": 2,
+    "risk_notes": "Installation language; ensure installation is a separate line item/SOW and not bundled into equipment description."
+  },
+  {
+    "title": "Marine-Qualified LED Lighting Conversion and Ancillary Support Package for USNS Comfort (TAH-20) Hospital Ship Medical Relief Operations",
+    "category": "lighting",
+    "additional_info": "This package provides critical equipment required to support MSC hospital ship medical relief and mission sustainment operations aboard the USNS Comfort (TAH-20). Reliable, compliant lighting is mission-essential for patient care, operational safety, and shipboard readiness during humanitarian assistance and disaster relief missions.\n\nThe package includes vaporproof LED fixtures, floodlight LEDs, connectors, brackets, and support hardware necessary to execute and sustain shipboard lighting upgrades in medical treatment areas, patient wards, and mission-critical workspaces. All items are TAA/BAA compliant and engineered to meet maritime operational requirements, including salt spray resistance per ASTM B117, vibration tolerance per MIL-STD-167-1A, and shock resistance compliant with MIL-S-901D Grade A. Fixtures maintain a minimum ingress protection rating of IP66, with select luminaires rated IP67 for exposed or high-risk areas. Color temperature specified within 4000K–5000K range, with emergency backup functionality included on designated fixtures to ensure continuity of operations under casualty or emergency conditions.",
+    "tags": ["LED", "fixtures", "maritime", "TAA", "BAA"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "Installation Services – LED Lighting Conversion for USNS Comfort (TAH-20)",
+    "category": "installation",
+    "additional_info": "This line provides installation services in direct support of the LED lighting conversion package aboard the USNS Comfort (TAH-20). Scope includes removal and compliant disposal of existing fluorescent fixtures, installation of new LED fixtures and mounting hardware, and verification of system functionality. These services are mission-critical to ensure operational readiness and the ability of the Comfort to provide rapid medical relief in support of MSC humanitarian and disaster response missions.",
+    "tags": ["installation", "LED", "USNS"],
+    "tier": 2,
+    "risk_notes": "Installation language; keep as separate line item/SOW. Do not embed install scope within the equipment line."
+  },
+  {
+    "title": "Deployable rack mount suite",
+    "category": "staging",
+    "additional_info": "Suite consists of items needed to provide operational support and safety measures when out on exercises. Components include deployable rack tire mounts, cross brace mount and hardware. Material will ensure rapid ability to adapt to various obstacles and other challenges in ground transport as well as impart ongoing stability and peace of mind during vehicular exercises. It houses spares and keeps them secure and operationally prepared.",
+    "tags": ["mounts", "exercise", "transport"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "Special Operational Shelving System",
+    "category": "dive",
+    "additional_info": "Critical equipment required. System provides heavy duty shelving and support to house equipment for diving operations. System is TAA compliant.",
+    "tags": ["shelving", "dive", "TAA"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "Storage Wall System",
+    "category": "staging",
+    "additional_info": "System is critical to organizational awareness and space saving. Material to be implemented in sensitively compartmentalized area. Portions of system include filing and cabinetry. All material is TAA compliant.",
+    "tags": ["storage", "cabinetry", "TAA"],
+    "tier": 2,
+    "risk_notes": "Contains facility-adjacent wording (compartmentalized area; filing/cabinetry). Approved historically, but can drift toward office/storage interpretation if not anchored to operational equipment."
+  },
+  {
+    "title": "Storage wall and work center readiness station",
+    "category": "staging",
+    "additional_info": "The storage wall and work center readiness station is critical to organizational awareness and space saving. Material to be implemented in a sensitively compartmentalized area. Station is constructed to ensure safety and peace of mind for all applicable personnel. Material is made in the USA and TAA compliant.",
+    "tags": ["storage", "work center", "TAA"],
+    "tier": 2,
+    "risk_notes": "Work center/readiness station phrasing can be interpreted as admin/facility support. Keep equipment/staging anchor concrete and avoid 'office/workstation' drift."
+  },
+  {
+    "title": "Storage Wall & Work Center Readiness Station",
+    "category": "staging",
+    "additional_info": "The Storage Wall & Work Center Readiness Station consists of commercial storage and work-center components used for equipment organization and staging. All items are portable, commercial, and TAA compliant. No installation, construction, or facility modifications are required.",
+    "tags": ["storage", "portable", "TAA"],
+    "tier": 2,
+    "risk_notes": "Work-center phrasing. Approved, but ensure it is framed as equipment staging/support (not administrative workspace)."
+  },
+  {
+    "title": "Work Center Readiness Station",
+    "category": "staging",
+    "additional_info": "Mission-ready modular workstation engineered to support operational tasks across administrative, technical, and logistics environments. Features integrated work surfaces and secure storage to facilitate workflow efficiency and personnel readiness. Suitable for deployment in fixed facilities or mobile operations centers. Constructed for durability and long-term field use. TAA compliant.",
+    "tags": ["workstation", "storage", "TAA"],
+    "tier": 2,
+    "risk_notes": "High drift risk: includes 'workstation', 'administrative', 'workflow'. You have direct rejections for modular office/workspace. Treat as historically approved but risky under current enforcement."
+  },
+  {
+    "title": "Expeditionary Tool and Equipment Station",
+    "category": "staging",
+    "additional_info": "Commercial expeditionary tool and equipment support system used to store, organize, and stage operational tools and mission equipment. This item consists of portable, non-structural components intended for deployment within existing operational environments to support maintenance, repair, and readiness activities. No construction, facility modification, or structural installation included. Trade Agreements Act (TAA) compliant.",
+    "tags": ["portable", "non-structural", "TAA"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "Expeditionary Tool and Equipment Station",
+    "category": "staging",
+    "additional_info": "Utilized to maximize space and efficiency with regard to mission critical tools and other equipment. Material is significantly important for mission readiness while abroad and at home. Station also ensures accountability and organizational awareness and accessbility for all end users.",
+    "tags": ["tools", "staging", "station"],
+    "tier": 2,
+    "risk_notes": "Contains 'accountability' language (previously rejected pattern). If used, remove personnel/accountability framing and keep it equipment/staging focused."
+  },
+  {
+    "title": "Test and Weight Stand",
+    "category": "maintenance_support",
+    "additional_info": "Stand is utilized to ensure accuracies with regard to weights and measurements for special operational material on forward operating vessels. Our vessels require precision and pinpoint accuracy to ensure mission readiness, safety and impeccable response time.",
+    "tags": ["calibration", "weights", "measurement"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "Expeditionary Compression and Testing System",
+    "category": "maintenance_support",
+    "additional_info": "System is implemented for thorough measurements and testing of various gear related to expeditionary missions of forward operating vessels and personnel within. Made in the USA and TAA compliant.",
+    "tags": ["testing", "expeditionary", "TAA"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "Air purification and testing suite",
+    "category": "dive",
+    "additional_info": "Critical Equipment Required. The Air Purification and Testing Suite is used for filtration of potentially non-breathable air. Suite consists of hose of various sizes, filter and adapters. Material is made in the USA and TAA compliant.",
+    "tags": ["filtration", "hose", "adapters", "TAA"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "Air purification ensemble",
+    "category": "dive",
+    "additional_info": "Suite utilized for air purification in support of dive operations; thus resulting in a safer working environment for key personnel. Components include purifier, hose, frame, panel, support assembly, remote starting device. Material is made in the USA and TAA compliant.",
+    "tags": ["purifier", "hose", "dive", "TAA"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "Maritime Dive Air Compression Suite",
+    "category": "dive",
+    "additional_info": "Suite consists of air compressor and accompanying spare components to assist with dive operations.",
+    "tags": ["compressor", "spares", "dive"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "Air compressor suite",
+    "category": "dive",
+    "additional_info": "Suite consists of air compressor and accompanying spare components to assist with dive operations.",
+    "tags": ["compressor", "spares", "dive"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "Expeditionary Dive Air Compression Support Package",
+    "category": "dive",
+    "additional_info": "This procurement addresses the requirement for a comprehensive dive air compression support package designed to sustain Navy dive operations, underwater ship husbandry, and fleet sustainment tasks conducted at Portsmouth Naval Shipyard – Detachment San Diego. Reliable compressed air capability is mission-essential for supporting diver readiness, underwater inspection and repair, and other mission-critical maintenance evolutions that ensure fleet operational availability.\n\nThe package shall encompass all necessary compressor units, filtration, containment skids, and auxiliary equipment required to execute and sustain compressed air support for dive and maintenance operations. Systems shall be capable of continuous-duty performance, delivering consistent compressed air supply across required pressure ranges to support extended dive and maintenance missions. This capability directly supports fleet sustainment operations by ensuring compressed air availability for extended dive missions and maintenance readiness.",
+    "tags": ["compressor", "filtration", "dive", "maintenance"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "Expeditionary Dive Storage Compartment",
+    "category": "dive",
+    "additional_info": "Critical Equipment Required! Compartment geared to support dive operations and personnel involved therein. It's designed with safety, readiness and mission speed and efficiency at the forefront. Made in the USA and TAA compliant.",
+    "tags": ["storage", "dive", "TAA"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "Expeditionary dive storage compartment",
+    "category": "dive",
+    "additional_info": "Compartment will be used to safely and effectively store a wide variety of special operational equipment pertaining to dive operations. Compartment includes custom shelving meticulously designed to satisfy stringent requirements for mission readiness for essential personnel.",
+    "tags": ["storage", "shelving", "dive"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "Breaching Ram and Cutting System",
+    "category": "breaching",
+    "additional_info": "Utilized for breaching in exingency situations. Implemented for rapid response and safety of all personnel in potentially hazardous environments. Components include cutter, drawbar and worklamp. Material is made in the USA and TAA compliant.",
+    "tags": ["cutter", "drawbar", "worklamp", "TAA"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "Portable Fire Training Support Package",
+    "category": "fire_training",
+    "additional_info": "This item consists of a portable fire-response training package used to conduct essential extinguisher proficiency exercises for maintenance and operational personnel. The package includes fire-training components, training aids, and support accessories required to run basic fire-response drills in shop and facility environments.\n\nThese materials support command safety readiness by enabling personnel to maintain required emergency-response skills for safe shipyard and detachment operations. All components are TAA compliant.",
+    "tags": ["training", "extinguisher", "portable", "TAA"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "Fire Suppression Suite",
+    "category": "fire_safety",
+    "additional_info": "Utilized for fire suppression, thus ensuring readiness and safety of key personnel. Components include hoses, fittings and couplings.",
+    "tags": ["hoses", "fittings", "couplings"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "Fire Alarm and Emergency Notification Suite",
+    "category": "fire_safety",
+    "additional_info": "Suite will be used to enhance fire alarm stations and includes emergency call boxes, antennas, cable assemblies and bases.",
+    "tags": ["fire alarm", "notification", "cables"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "FIRE PREVENTION PLATE SYSTEM",
+    "category": "fire_safety",
+    "additional_info": "Used to support fire suppression and prevention for associated personnel. Assists with the support and production of a variety of fire resistant containers and receptacles throughout the yard, thus ensuring safety and readiness for all associated personnel. Components include roller, radiator and supports. Material is made in the USA and TAA compliant.",
+    "tags": ["roller", "radiator", "fire prevention", "TAA"],
+    "tier": 2,
+    "risk_notes": "Mentions containers/receptacles; can drift into packaging/containers which has been rejected. Keep emphasis on equipment/system components."
+  },
+  {
+    "title": "Shelter Flooring System",
+    "category": "shelter",
+    "additional_info": "Temporary shelter flooring - expeditiously deployed and supports Naval personnel with a safe and non-slip flooring system.",
+    "tags": ["flooring", "non-slip", "temporary"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "Ruggedized Shelter System",
+    "category": "shelter",
+    "additional_info": "Provide all components and materials required for a ruggedized shelter system, including structural frame sections, fittings, fasteners, and mil-spec compliant cover materials. Package will be matched to existing specifications for fit and function. Assembly support will be included to ensure operational readiness. All materials supplied will be TAA and Berry Compliant.",
+    "tags": ["shelter", "Berry", "TAA"],
+    "tier": 2,
+    "risk_notes": "Mentions structural frame/assembly support; ensure this remains equipment and not construction/facility modification. Keep installation separate if required."
+  },
+  {
+    "title": "Fabric Structure Door Ensemble",
+    "category": "shelter",
+    "additional_info": "To be utilized for security of structure housing special operational equipment. Additional security will allow for safe keeping of material and ensure peace of mind for end users. Components include door, hood and guides. Material is made in the USA and TAA compliant.",
+    "tags": ["door", "guides", "security", "TAA"],
+    "tier": 2,
+    "risk_notes": "Facility/structure-adjacent wording; keep framed as commercial components supporting a deployable shelter/equipment system (not a facility upgrade)."
+  },
+  {
+    "title": "Mobile Power Support Kit",
+    "category": "power",
+    "additional_info": "Will be implemented for portable power distribution and sustainability for expeditionary missions. Components include transformer, heavy duty support and weather enclosure. Previously purchased on SPE8EJ21D0022- SPE8EL23FW29Y",
+    "tags": ["transformer", "enclosure", "portable power"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "Naval Expeditionary Power Supply System",
+    "category": "power",
+    "additional_info": "The Naval expeditionary power supply system is implemented for power generation for mission critical personnel while abroad. The compilation of system components ensures efficient expenditure of resources, but also focuses of safety of end user. Components include control panel, power pack, and leads.",
+    "tags": ["power pack", "control panel", "leads"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "Mobile Power Generation Distribution Ensemble",
+    "category": "power",
+    "additional_info": "Power generation and distribution utilized to support special operational equipment and missions. Components include distributor, receptacles, support poles, voltmeter, transformer and weatherproof enclosure. Made in the USA and TAA compliant.",
+    "tags": ["distributor", "transformer", "enclosure", "TAA"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "Secured facility video surveillance system",
+    "category": "security_surveillance",
+    "additional_info": "Utilized for still shots and video surveillance of secured facility to ensure protection of personnel and materials within. Components include network cameras, video recorder and cabling. All material is TAA compliant.",
+    "tags": ["cameras", "recorder", "cabling", "TAA"],
+    "tier": 2,
+    "risk_notes": "Facility security language; approved historically. Keep this equipment-forward and avoid implying facility upgrades/installation."
+  },
+  {
+    "title": "Automated ECP Badge Reader System",
+    "category": "security_access",
+    "additional_info": "System serves as full proof and secure entry control point. It is automated ensuring streamlining of efforts for all personnel. It will quickly grant access to submarines involved in dive operations, but only to previously approved and vetted personnel, thus ensuring the confidentiality of sensitive material within. All material is TAA compliant.",
+    "tags": ["badge reader", "access control", "dive"],
+    "tier": 2,
+    "risk_notes": "Access control + personnel monitoring language; can drift into facility/security system scope and admin/accountability themes. Keep equipment components explicit and separate installation."
+  },
+  {
+    "title": "Security Access and Entry Control Point System",
+    "category": "security_access",
+    "additional_info": "System will be used for control and monitoring of personnel in senstive and compartmentalized area. Control point is required IAW NAVSEA fire requirements and will work in conjuction with muster requirements and rendevous points.",
+    "tags": ["entry control", "NAVSEA", "muster"],
+    "tier": 2,
+    "risk_notes": "Monitoring/muster language is close to personnel tracking/workflow. Treat as approved-but-high-scrutiny and keep equipment explicit."
+  },
+  {
+    "title": "Status Board Suite",
+    "category": "communications",
+    "additional_info": "Suite consists of components necessary to support status boards. Status boards are essential in communication and placement of forward operating vessels used in dive operations. Components include switches, tubes and PPE dispensers. All material is TAA compliant.",
+    "tags": ["switches", "PPE", "status board", "TAA"],
+    "tier": 2,
+    "risk_notes": "Status boards can be interpreted as admin/workflow. If used, anchor tightly to operational equipment/mission function and keep it equipment-forward."
+  },
+  {
+    "title": "High Powered Camera and Communication Device System",
+    "category": "communications",
+    "additional_info": "System is implemented with regard to key visual identification features of mission critical points of interest related to dive operations. Additional components include battery charger, carrying case and adapters.",
+    "tags": ["camera", "charger", "adapters", "dive"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "Expeditionary Communications and Data Storage Support Center",
+    "category": "communications",
+    "additional_info": "Critical equipment required! The expeditionary communications and support center is integral for the purpose of data storage, transmission and retention to ensure mission readiness at home or abroad. Material is TAA compliant and is available to ship in a timely manner to ensure emergent mission requirement.",
+    "tags": ["data storage", "transmission", "TAA"],
+    "tier": 2,
+    "risk_notes": "‘Data storage/transmission’ can read like IT/admin. Make sure it is tangible equipment (servers, rugged storage devices, comms hardware) and not a service/workflow system."
+  },
+  {
+    "title": "Ruggedized Mobile Computing Package",
+    "category": "ruggedized_computing",
+    "additional_info": "Provides secure, durable mobile computing capability for field and operational environments. Supports data entry, communications, and mission applications where traditional desktop systems are impractical.",
+    "tags": ["mobile computing", "communications"],
+    "tier": 2,
+    "risk_notes": "Computing/IT wording can be scrutinized; keep it clearly as ruggedized hardware (not services, software subscriptions, or networked admin systems)."
+  },
+  {
+    "title": "Mission Utilization Support Materials Package",
+    "category": "staging",
+    "additional_info": "This item consists of mission utilization support materials used by Assault Craft Unit FIVE (ACU-5) to support operational equipment staging, preparation, and deployment activities. These materials enable personnel to properly organize and support mission-essential gear during pre-deployment and operational tasking. All components are TAA compliant.",
+    "tags": ["ACU-5", "staging", "deployment", "TAA"],
+    "tier": 1,
+    "risk_notes": ""
+  },
+  {
+    "title": "GEM Electric Vehicles",
+    "category": "mobility",
+    "additional_info": "Allows for immediate response in the event of an emergency thus enabling critical personnel to arrive onsite safely, immediately and in congested areas. Consists of utility vehicle, camera, LED lights, flatbed and ladder rack. Made in the USA and TAA compliant.",
+    "tags": ["vehicle", "camera", "LED", "TAA"],
+    "tier": 2,
+    "risk_notes": "Vehicles/mobility can trigger separate rules/interpretations depending on program. Approved historically, but treat as higher scrutiny and keep the equipment list explicit."
+  },
+  {
+    "title": "Expeditionary Communication and Tracing Suite",
+    "category": "communications",
+    "additional_info": "Suite serves as efficient use of communication for applicable personnel on expeditionary missions. Suite is also capable of tracing personnel within given AOR for accountability purposes. Components include control panel, hardware and communication device.",
+    "tags": ["communications", "personnel tracing", "accountability"],
+    "tier": 2,
+    "risk_notes": "Contains personnel tracing and accountability language. This overlaps directly with rejected patterns ('personnel tracking'). If used, remove tracing/accountability phrasing and keep it purely comms hardware/equipment."
+  }
+]
